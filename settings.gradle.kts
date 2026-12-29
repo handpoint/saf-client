@@ -14,9 +14,8 @@ dependencyResolutionManagement {
         // Handpoint Nexus: URL and credentials come from ~/.gradle/gradle.properties.
         maven {
             url = uri(providers.gradleProperty("MAVEN_URL").get())
-            isAllowInsecureProtocol = true
             // Ask this repository only for Handpoint artifacts; everything else comes from
-            // Google and Maven Central, never over this plain-HTTP connection.
+            // Google and Maven Central.
             content { includeGroupByRegex("com\\.handpoint.*") }
             credentials {
                 username = providers.gradleProperty("MAVEN_USER").get()

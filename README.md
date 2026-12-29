@@ -94,7 +94,7 @@ Only the Store and Forward API can send stored sales and ask for their status. S
 **1. Maven credentials** go in `~/.gradle/gradle.properties`, never in the project:
 
 ```properties
-MAVEN_URL=http://nexus.handpoint.ninja:8081/repository/public/
+MAVEN_URL=https://nexus.handpoint.ninja/repository/public/
 MAVEN_USER=provided-by-handpoint
 MAVEN_PASSWORD=provided-by-handpoint
 ```
